@@ -111,3 +111,7 @@ section > p { margin: 0 0 1rem; }
 @media (max-width: 30rem) {
   .skills div { grid-template-columns: 1fr; }
 }
+
+.privacy { margin-top: 4rem; color: var(--slate); font-size: 0.9rem; max-width: 36rem; }
+.privacy p { margin: 0; }
+@media (min-width: 56rem) { .privacy { grid-column: 2; margin-top: 3rem; } }

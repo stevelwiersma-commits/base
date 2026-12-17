@@ -1,6 +1,12 @@
+import { useEffect } from 'react'
 import { profile, projects, about, skills } from './data.js'
+import { trackVisit } from './track.js'
 
 export default function App() {
+  useEffect(() => {
+    trackVisit('portfolio')
+  }, [])
+
   return (
     <div className="page">
       <header className="rail">
@@ -59,6 +65,13 @@ export default function App() {
           </p>
         </section>
       </main>
+
+      <footer className="privacy">
+        <p>
+          This site counts visits anonymously: no cookies, and no IP addresses are stored.
+          Browsers that send "Do Not Track" are not counted.
+        </p>
+      </footer>
     </div>
   )
 }
